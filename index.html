@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio in 30 Days — Build your portfolio, even if you don't know where to start</title>
+<meta name="description" content="A free 30-day guide for students: a day-by-day plan, a portfolio builder, templates by sector, and free tools and tutorials. Build a real portfolio in one month.">
+<meta name="theme-color" content="#006A4E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a class="logo" href="#top">Portfolio <span>in 30 Days</span></a>
+    <div class="nav-links">
+      <a href="#plan">30-Day Plan</a>
+      <a href="#builder">Builder</a>
+      <a href="#templates">Templates</a>
+      <a href="#tools">Tools &amp; Tutorials</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <button class="theme-btn" id="themeToggle" type="button">🌙 Dark</button>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Free guide for students · No experience needed</p>
+    <h1>Build your portfolio in 30 days — even if you don't know where to start.</h1>
+    <p class="lede">Most students don't fail at portfolios because they lack talent. They fail because nobody told them what to do first. This site tells you — one small step a day, with a builder that turns your answers into a real portfolio you can share.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#builder">Start the Builder →</a>
+      <a class="btn ghost" href="#plan">See the 30-Day Plan</a>
+    </div>
+    <p class="hero-note">Free forever · No sign-up · Your work is saved only in your own browser</p>
+    <div class="steps">
+      <div class="step-card"><span class="step-num">1</span><h3>Discover — Week 1</h3><p>Find out who you are, what you can already do, and which sector to aim at. No building yet — just clarity.</p></div>
+      <div class="step-card"><span class="step-num">2</span><h3>Build &amp; Design — Weeks 2–3</h3><p>Write your About and projects, pick a template, and use the builder to turn it into a clean portfolio page.</p></div>
+      <div class="step-card"><span class="step-num">3</span><h3>Launch — Week 4</h3><p>Deploy it free, fix your LinkedIn, share it, and apply to real opportunities with a link you are proud of.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 30-DAY PLAN -->
+<section id="plan">
+  <div class="container">
+    <p class="eyebrow">Your roadmap</p>
+    <h2>The 30-Day Plan</h2>
+    <p class="section-intro">One task a day, about 30–60 minutes each. Tick each day off as you finish it — your progress is saved in your browser, so you can close the tab and come back tomorrow.</p>
+    <div class="progress-wrap">
+      <span class="progress-text" id="progressText">0 of 30 days done — 0%</span>
+      <span id="progressNote" style="color:var(--muted)"> Tick Day 1 to start. One small step a day is the whole method.</span>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <p style="margin:10px 0 0"><button class="btn secondary small" id="resetPlan" type="button">Reset progress</button></p>
+    </div>
+    <div id="planWeeks"></div>
+  </div>
+</section>
+
+<!-- BUILDER -->
+<section id="builder" class="builder">
+  <div class="container">
+    <p class="eyebrow">The core tool</p>
+    <h2>Portfolio Builder</h2>
+    <p class="section-intro">Answer four short steps and get a clean mini portfolio. Nothing is uploaded anywhere — your answers stay in your browser. At the end, copy the HTML or download it as a file you can publish.</p>
+    <div class="wizard">
+      <div class="wizard-steps">
+        <div class="wstep active">1 · You</div>
+        <div class="wstep">2 · Skills</div>
+        <div class="wstep">3 · Projects</div>
+        <div class="wstep">4 · Preview</div>
+      </div>
+
+      <div class="wpanel active" data-panel="0">
+        <h3>Step 1 — Who are you?</h3>
+        <label for="bName">Your full name</label>
+        <input type="text" id="bName" placeholder="e.g. Kashif Reza" autocomplete="name">
+        <label for="bSector">Your sector</label>
+        <select id="bSector">
+          <option>CSE</option><option>Design</option><option>Business</option>
+          <option>Engineering</option><option>Medical</option><option>Content Creator</option><option>Other</option>
+        </select>
+        <label for="bGoal">Your goal line <span class="hint">— one sentence: what do you want this portfolio to help you get?</span></label>
+        <input type="text" id="bGoal" placeholder="e.g. A software internship where I can build real products">
+      </div>
+
+      <div class="wpanel" data-panel="1">
+        <h3>Step 2 — Your skills</h3>
+        <p class="hint">Pick your 3 strongest skills. Be honest about your level — "Learning" is a real level.</p>
+        <div class="grid2">
+          <div><label for="bSkill1">Skill 1</label><input type="text" id="bSkill1" placeholder="e.g. Python"></div>
+          <div><label for="bLevel1">Level</label><select id="bLevel1"><option>Learning</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+          <div><label for="bSkill2">Skill 2</label><input type="text" id="bSkill2" placeholder="e.g. HTML &amp; CSS"></div>
+          <div><label for="bLevel2">Level</label><select id="bLevel2"><option>Learning</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+          <div><label for="bSkill3">Skill 3</label><input type="text" id="bSkill3" placeholder="e.g. Problem solving"></div>
+          <div><label for="bLevel3">Level</label><select id="bLevel3"><option>Learning</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+        </div>
+      </div>
+
+      <div class="wpanel" data-panel="2">
+        <h3>Step 3 — Your projects</h3>
+        <p class="hint">Class projects count. For each one, say what it is and what YOU did — that is what recruiters read.</p>
+        <label for="bProj1Title">Project 1 — title</label>
+        <input type="text" id="bProj1Title" placeholder="e.g. Student result calculator">
+        <label for="bProj1Did">What did you do?</label>
+        <textarea id="bProj1Did" placeholder="e.g. Built it in Python: takes marks as input, calculates GPA, and saves results to a file."></textarea>
+        <label for="bProj1Link">Link (optional)</label>
+        <input type="url" id="bProj1Link" placeholder="https://github.com/yourname/project">
+        <label for="bProj2Title">Project 2 — title</label>
+        <input type="text" id="bProj2Title" placeholder="e.g. Personal portfolio website">
+        <label for="bProj2Did">What did you do?</label>
+        <textarea id="bProj2Did" placeholder="e.g. Designed and built my own one-page portfolio in HTML and CSS and deployed it free on Vercel."></textarea>
+        <label for="bProj2Link">Link (optional)</label>
+        <input type="url" id="bProj2Link" placeholder="https://your-portfolio.vercel.app">
+      </div>
+
+      <div class="wpanel" data-panel="3">
+        <h3>Step 4 — Your portfolio preview</h3>
+        <div class="preview" id="previewBox"></div>
+        <div class="preview-actions">
+          <button class="btn" id="copyHtmlBtn" type="button">Copy HTML</button>
+          <button class="btn ghost" id="downloadHtmlBtn" type="button">Download as .html</button>
+        </div>
+        <p class="hint" style="margin-top:12px">Download gives you a standalone portfolio file. Put it on GitHub, deploy it on Vercel (see the tutorial below), and share the link.</p>
+      </div>
+
+      <div class="wizard-nav">
+        <button class="btn secondary" id="prevBtn" type="button" style="visibility:hidden">← Back</button>
+        <button class="btn" id="nextBtn" type="button">Next →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMPLATES -->
+<section id="templates">
+  <div class="container">
+    <p class="eyebrow">Steal the structure</p>
+    <h2>Templates &amp; Inspiration by Sector</h2>
+    <p class="section-intro">A good portfolio is different in every field. Pick your sector, copy its structure, and fill it with your own work. "Use this structure" sets the sector in the builder above.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>💻 CSE / Software</h3>
+        <p>A good CSE portfolio shows <strong>code that runs</strong>: live links, GitHub repos, and what you built — not just languages you list.</p>
+        <ul><li>Hero: name, goal line, GitHub + live demo links</li><li>Projects: 2–3 apps with screenshots, stack, and your role</li><li>Skills &amp; problem solving: languages, DSA, contests</li></ul>
+        <button class="btn small" type="button" data-sector="CSE">Use this structure</button>
+      </div>
+      <div class="card">
+        <h3>🎨 Design</h3>
+        <p>A good design portfolio shows <strong>visual work first</strong>: big images, the problem behind each piece, and your process.</p>
+        <ul><li>Hero: your best work as the first thing people see</li><li>Case studies: brief → process → final design</li><li>Tools &amp; style: Figma, Canva, typography, colour</li></ul>
+        <button class="btn small" type="button" data-sector="Design">Use this structure</button>
+      </div>
+      <div class="card">
+        <h3>📊 Business</h3>
+        <p>A good business portfolio shows <strong>results</strong>: numbers, decisions you made, and problems you solved — not just job titles.</p>
+        <ul><li>Hero: what you do and who you help</li><li>Projects: a campaign, a plan, or an analysis with results</li><li>Skills: Excel, presentations, marketing, leadership</li></ul>
+        <button class="btn small" type="button" data-sector="Business">Use this structure</button>
+      </div>
+      <div class="card">
+        <h3>⚙️ Engineering</h3>
+        <p>A good engineering portfolio shows <strong>things you built or measured</strong>: diagrams, photos, calculations, and what changed because of your work.</p>
+        <ul><li>Hero: your discipline and what you build</li><li>Projects: lab work, designs, prototypes with photos</li><li>Skills: CAD, lab tools, safety, teamwork</li></ul>
+        <button class="btn small" type="button" data-sector="Engineering">Use this structure</button>
+      </div>
+      <div class="card">
+        <h3>🩺 Medical</h3>
+        <p>A good medical portfolio shows <strong>learning and care</strong>: clinical experience, research, volunteering — never patient details.</p>
+        <ul><li>Hero: your field and where you are training</li><li>Experience: rotations, clinics, volunteering</li><li>Learning: courses, research, presentations</li></ul>
+        <button class="btn small" type="button" data-sector="Medical">Use this structure</button>
+      </div>
+      <div class="card">
+        <h3>🎬 Content Creator</h3>
+        <p>A good creator portfolio shows <strong>your best work playing</strong>: embedded videos, views and growth, and the topics you cover.</p>
+        <ul><li>Hero: your channel, your niche, your best video</li><li>Best work: 3–6 videos or posts with links</li><li>Growth: what you learned, audience, collaborations</li></ul>
+        <button class="btn small" type="button" data-sector="Content Creator">Use this structure</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS & TUTORIALS -->
+<section id="tools" class="builder">
+  <div class="container">
+    <p class="eyebrow">Free only</p>
+    <h2>Tools &amp; Tutorials</h2>
+    <p class="section-intro">Everything here is free. You do not need to buy anything to build a good portfolio.</p>
+    <h3>Free tools</h3>
+    <div class="tool-list">
+      <div class="tool"><strong>GitHub</strong><span>Store your code and projects, and host your portfolio for free.</span></div>
+      <div class="tool"><strong>Vercel</strong><span>Deploy your site free in minutes and get a shareable live link.</span></div>
+      <div class="tool"><strong>Canva</strong><span>Design a header image, CV layout, or project cover — free templates included.</span></div>
+      <div class="tool"><strong>Google Docs</strong><span>Write your CV and About, then export a clean PDF.</span></div>
+      <div class="tool"><strong>LinkedIn</strong><span>Your professional profile — link your portfolio here so recruiters find it.</span></div>
+      <div class="tool"><strong>Figma</strong><span>Free design tool to sketch your portfolio layout before you build it.</span></div>
+      <div class="tool"><strong>VS Code</strong><span>Free code editor for writing and editing your HTML and CSS.</span></div>
+      <div class="tool"><strong>ChatGPT / Gemini</strong><span>Ask for help phrasing your About or fixing an error — then check the result yourself.</span></div>
+    </div>
+    <h3>Short tutorials</h3>
+    <div class="cards">
+      <div class="card tutorial"><h3>Write an About in 5 lines</h3><ol><li>Line 1: who you are and what you study or do.</li><li>Line 2: the skill you are strongest at.</li><li>Line 3: one project you are proud of.</li><li>Line 4: what you want next (internship, job, freelance).</li><li>Line 5: one honest sentence about why it matters to you.</li></ol></div>
+      <div class="card tutorial"><h3>Turn a class project into a portfolio project</h3><ol><li>Write the real problem it solves, not just the assignment title.</li><li>List what YOU did — your code, your design, your part.</li><li>Add a screenshot or a live link.</li><li>Add one line: what you learned and what you would improve.</li></ol></div>
+      <div class="card tutorial"><h3>Take good project screenshots</h3><ol><li>Close extra tabs and hide personal notifications first.</li><li>Capture the full screen at the largest size you can.</li><li>Crop to the important part — remove empty space.</li><li>Save as PNG and check it looks sharp on your phone.</li></ol></div>
+      <div class="card tutorial"><h3>Deploy free on Vercel</h3><ol><li>Push your site files to a GitHub repository.</li><li>Go to vercel.com and sign in with GitHub.</li><li>Click "Add New Project" and pick your repository.</li><li>Click Deploy — your live link appears in about a minute.</li><li>Share that link on LinkedIn and in your CV.</li></ol></div>
+      <div class="card tutorial"><h3>Fix your LinkedIn in 1 hour</h3><ol><li>Add a clear photo and a headline with your goal, not just "Student".</li><li>Copy your portfolio About into the LinkedIn About section.</li><li>Add your two best projects with links.</li><li>Add your live portfolio link to your profile and your CV.</li><li>Follow 5 people or companies in your sector and comment on one post.</li></ol></div>
+      <div class="card tutorial"><h3>What recruiters actually look for</h3><ol><li>Can they understand what you do in 10 seconds? If not, shorten your hero.</li><li>Is there proof — a live link, a screenshot, a result — not just claims?</li><li>Is your contact info easy to find? One click to email you.</li><li>Does it look cared for? No broken links, no spelling mistakes, no empty sections.</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <p class="eyebrow">Honest answers</p>
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>I have no projects yet. Can I still build a portfolio?</summary><p>Yes. Start with one small thing in Week 2 — a calculator, a to-do app, a poster, a short report. One finished small project is worth more than a list of skills with no proof. The plan gives you a day to build it.</p></details>
+    <details><summary>Do I need to know coding to use this site?</summary><p>No. The builder makes a portfolio from your answers with no code at all. If you want to edit the downloaded HTML later, the tutorials and free tools on this page will teach you the basics as you go.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. This guide, the builder, and every tool listed on this page have free plans that are enough for a student portfolio. You never need to pay to finish the 30 days.</p></details>
+    <details><summary>What if I miss a day?</summary><p>Nothing breaks. Your progress is saved in your browser, so just do the next day when you can. The 30 days are a pace, not a deadline — finishing in 40 days still counts.</p></details>
+    <details><summary>Can I use this portfolio to apply for jobs or internships?</summary><p>Yes — that is the point. Put your live link in your CV, your LinkedIn profile, and every application. Recruiters would rather click one good link than read a long CV.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Built by Kashif Reza</strong> — I struggled with this too, so I built the guide I wished I had.</p>
+    <p>Portfolio in 30 Days · Free for students · Your data stays in your browser · v0.1</p>
+    <p><a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
