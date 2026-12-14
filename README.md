@@ -2,6 +2,8 @@
 
 A free guide that helps students build a real portfolio in 30 days — even if they don't know where to start.
 
+**Live site: https://portfolio-in-30-days.vercel.app**
+
 It was born from the builder's own struggle: Kashif Reza, a CSE student in Bangladesh, found building his own portfolio confusing because nobody told him what to do first. This site is the guide he wished he had.
 
 ## Who it's for
